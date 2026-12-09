@@ -2,6 +2,14 @@
 
 All notable changes to `Popover` will be documented in this file
 
+## 3.1.1 - 2026-12-09
+
+### What's Changed
+
+* Bump stefanzweifel/changelog-updater-action from 1.12.0 to 1.13.3 by @dependabot[bot] in https://github.com/lara-zeus/popover/pull/48
+
+**Full Changelog**: https://github.com/lara-zeus/popover/compare/3.1.0...3.1.1
+
 ## 3.0.2 - 2026-04-29
 
 ### What's Changed
@@ -132,11 +140,13 @@ PopoverColumn::make('email')
 
 
 
+
 ```
 now in your LW view:
 
 ```html
 <livewire:user-card :$record :key="$record->id.'-'.$type"/>
+
 
 
 
